@@ -2,7 +2,7 @@ import React from "react";
 import QuienesSomos from "../../public/QuienesSomos.png";
 import Peluches from "../../public/peluches.jpg";
 import Macetas from "../../public/Productos-varios/Macetas.png";
-import Planta from "../../public/Productos-varios/Planta.png";
+import Planta from "../../public/Productos-varios/planta.png";
 import Planta2 from "../../public/Productos-varios/Planta2.png";
 import Sustrato from "../../public/Productos-varios/sustrato.png";
 import Arreglo from "../../public/Arreglos-funebres/Arreglo.png";
